@@ -30,7 +30,7 @@ class TicTacToe {
     }
   };
 
-  public board: number[][];
+  private board: number[][];
 
   public clearBoard(): void {
     this.board = Array.from({ length: 4}, () => Array(4).fill(0));
